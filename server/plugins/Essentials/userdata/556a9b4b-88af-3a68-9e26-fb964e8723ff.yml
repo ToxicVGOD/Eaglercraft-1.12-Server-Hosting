@@ -1,0 +1,143 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1774895538790
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1774895977480
+  login: 1774893974086
+money: '0'
+last-account-name: Epstien
+logoutlocation:
+  world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+  world-name: world
+  x: -850.7463317147287
+  y: 69.02442408821369
+  z: -771.2161320035243
+  yaw: -214.700927734375
+  pitch: 11.850008964538574
+lastlocation:
+  world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+  world-name: world
+  x: -41.855292968365525
+  y: 72.0
+  z: -48.89064935814831
+  yaw: 232.95005798339844
+  pitch: 42.29999542236328
+homes:
+  home:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: -49.5
+    y: 77.0
+    z: -50.5
+    yaw: 253.6500244140625
+    pitch: 23.849992752075195
+  house:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: -40.35735451961312
+    y: 77.0
+    z: -51.21735963500928
+    yaw: 193.2000274658203
+    pitch: 20.24999237060547
+  goofy:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: -98.69999998807907
+    y: 24.0
+    z: 143.69999998807907
+    yaw: 61.9501953125
+    pitch: 2.3999907970428467
+  maybecave:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: 38.49888263116409
+    y: 70.0
+    z: -185.04881093394985
+    yaw: -81.75000762939453
+    pitch: 30.450010299682617
+  hole:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: 101.94323303178517
+    y: 58.0
+    z: -150.00139178802416
+    yaw: 59.70002746582031
+    pitch: 38.999996185302734
+  room:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: -41.68519053029836
+    y: 72.0
+    z: -47.944473210092845
+    yaw: 269.25006103515625
+    pitch: 30.29999542236328
+  garden:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: -22.69999998807907
+    y: 64.0
+    z: -61.35394089728889
+    yaw: -88.65000915527344
+    pitch: 41.999996185302734
+  gg:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: 100.4626743322994
+    y: 31.0
+    z: -127.09243613073434
+    yaw: 137.7000732421875
+    pitch: 8.099992752075195
+  lava:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: 109.25261000669362
+    y: 11.0
+    z: -140.30000001192093
+    yaw: 133.9500732421875
+    pitch: 34.79999542236328
+  lave:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: 80.04308532325504
+    y: 13.0
+    z: -135.27654665455685
+    yaw: -268.34991455078125
+    pitch: 33.749996185302734
+  farm:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: -3.0069872998704152
+    y: 63.0
+    z: -225.69999998807907
+    yaw: -6.14984130859375
+    pitch: -0.7500081062316895
+  portals:
+    world: 16b1cdb5-a87c-40ed-9e22-505bec26f471
+    world-name: world_nether
+    x: -16.833790488833444
+    y: 83.0
+    z: -10.754987684943707
+    yaw: 189.75006103515625
+    pitch: 83.69999694824219
+  village:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: -450.5
+    y: 70.0
+    z: -487.5
+    yaw: -200.90077209472656
+    pitch: 25.199995040893555

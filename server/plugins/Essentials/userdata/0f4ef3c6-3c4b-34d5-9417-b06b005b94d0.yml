@@ -1,0 +1,71 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1774894631806
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1774895545472
+  login: 1774894216163
+money: '0'
+last-account-name: Old_Major
+logoutlocation:
+  world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+  world-name: world
+  x: 712.364271246921
+  y: 51.0
+  z: 1187.2298666655854
+  yaw: 138.013671875
+  pitch: 30.29999542236328
+lastlocation:
+  world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+  world-name: world
+  x: -46.65620289569121
+  y: 77.0
+  z: -50.777293362417545
+  yaw: 324.0000305175781
+  pitch: 4.649991035461426
+homes:
+  village2:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: 556.6999999880791
+    y: 72.0
+    z: 1264.225276066806
+    yaw: 63.61285400390625
+    pitch: 23.54999351501465
+  village:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: 555.2471307606947
+    y: 71.0
+    z: 1268.6915276128163
+    yaw: 183.31298828125
+    pitch: 24.29999351501465
+  avillage:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: -455.1863253927478
+    y: 69.0
+    z: -485.4147542091775
+    yaw: -294.2008056640625
+    pitch: -2.4000115394592285
+  home:
+    world: 9f9e33b7-2f54-449c-b519-432d30c63e33
+    world-name: world
+    x: -49.5
+    y: 77.0
+    z: -50.5
+    yaw: 253.6500244140625
+    pitch: 23.849992752075195
